@@ -38,7 +38,17 @@ Returns a `pandas.DataFrame` with **one row per prize level per draw**:
 | 115000111 | 2026-12-04 | 94605250 | 貳獎 | 1798273 | 0 | 3 | 599424 |
 
 - 威力彩 has 10 prize levels per draw; 大樂透 has 8.
-- Data is available from 2007 (民國 96 年) to the present.
+- - Data is available from 2007 (大樂透) and 2008 (威力彩) to the present.
+
+## Project Structure
+
+```
+Taiwan-Lottery-Crawler/
+├── twlottery/
+│   └── lotto.py     # get_lotto
+├── README.md
+└── LICENSE
+```
 
 ## Notes
 
