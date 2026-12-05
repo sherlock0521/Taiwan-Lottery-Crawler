@@ -10,13 +10,13 @@ Supported games: 威力彩 (Super Lotto), 大樂透 (Lotto 6/49)
 ```bash
 git clone https://github.com/sherlock0521/Taiwan-Lottery-Crawler.git
 cd Taiwan-Lottery-Crawler
-pip install -r requirements.txt
+pip install requests pandas
 ```
 
 ## Usage
 
 ```python
-from twlottery import get_lotto
+from twlottery.lotto import get_lotto
 
 df = get_lotto("大樂透", "2026-10", "2026-12")
 print(df.head(10))
